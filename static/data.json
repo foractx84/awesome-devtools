@@ -1187,6 +1187,12 @@
       "description": "csvbox.io a no code, drop-in widget that allows you to accept spreadsheet files from users in minutes.",
       "url": "http://csvbox.io",
       "tags": ["Importer", "Spreadsheets", "SaaS"]
+    },
+    {
+      "name": "Agent QA",
+      "description": "Source-available QA agent for natural-language web and mobile tests, with persistent test memory, a CLI, and an MCP server.",
+      "url": "https://github.com/vostride/agent-qa",
+      "tags": ["AI", "Utilities", "WebDev"]
     }
   ]
 }
